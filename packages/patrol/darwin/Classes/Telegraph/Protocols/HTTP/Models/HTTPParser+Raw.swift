@@ -6,7 +6,9 @@
 //  Copyright © 2018 Building42. All rights reserved.
 //
 
-// import HTTPParserC
+#if canImport(HTTPParserC)
+import HTTPParserC
+#endif
 
 // MARK: Types
 
